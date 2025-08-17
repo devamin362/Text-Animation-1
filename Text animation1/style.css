@@ -1,0 +1,33 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.animated-text {
+    font-size: 3rem;
+    font-weight: bold;
+    opacity: 0;
+    animation: fadeSlide 2s ease forwards, colorChange 4s linear infinite alternate;
+}
+
+@keyframes fadeSlide {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes colorChange {
+    0% { color: #ff4b5c; }
+    50% { color: #00c9a7; }
+    100% { color: #ffde7d; }
+}
